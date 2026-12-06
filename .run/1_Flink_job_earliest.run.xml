@@ -1,0 +1,11 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="1. Flink job (earliest)" type="Application" factoryName="Application">
+    <option name="INCLUDE_PROVIDED_SCOPE" value="true" />
+    <option name="MAIN_CLASS_NAME" value="mk.ukim.finki.rnmp.hw1.EthTransfersJob" />
+    <module name="eth-transfers" />
+    <option name="PROGRAM_PARAMETERS" value="--offsets earliest" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
